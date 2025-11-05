@@ -1,0 +1,1 @@
+# Exercicio_media_aritmetica
